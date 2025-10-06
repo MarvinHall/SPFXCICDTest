@@ -1,0 +1,36 @@
+@import '~@fluentui/react/dist/sass/References.scss';
+
+.welcome {
+  padding: 20px;
+  background-color: #f9f9f9;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.title {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+#divStatus {
+  margin-top: 15px;
+  font-weight: 600;
+  color: #0078d4;
+}
+
+input,
+.ms-Dropdown {
+  margin-bottom: 15px;
+}
+
+.ms-TextField,
+.ms-Dropdown {
+  max-width: 320px;
+}
+
+.ms-DetailsList {
+  margin-top: 25px;
+  border: 1px solid #e1e1e1;
+  border-radius: 4px;
+  background-color: #fff;
+}

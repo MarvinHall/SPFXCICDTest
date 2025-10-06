@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "whichFolder": "subdir",
+    "solutionName": "CrudWithReact",
+    "componentType": "webpart",
+    "template": "react",
+    "componentName": "CrudDemo-wp",
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.18.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "crud-with-react",
+    "libraryId": "350594a0-b545-48eb-93b2-16bcfefd71b9",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionShortDescription": "CrudWithReact description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false
+  }
+}
